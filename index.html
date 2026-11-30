@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sports Injury Prevention and Rehabilitation</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f7fb;--surface:#fff;--ink:#12233b;--mute:#566580;--line:#d8e2ee;--navy:#0b2545;--navy2:#16355f;--em:#0a8f63;--emlt:#34d399;--warn:#d64545;--emsoft:#e2f5ec;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a1220;--surface:#111c30;--ink:#e8eef8;--mute:#a1b0c8;--line:#22304a;--em:#34d399;--warn:#ff8a8a;--emsoft:#0f3328}}
+:root[data-theme="dark"]{--bg:#0a1220;--surface:#111c30;--ink:#e8eef8;--mute:#a1b0c8;--line:#22304a;--em:#34d399;--warn:#ff8a8a;--emsoft:#0f3328}
+*{box-sizing:border-box}html,body{height:100%;margin:0;overflow:hidden}
+body{background:var(--bg);color:var(--ink);font-family:"Noto Sans KR",system-ui,sans-serif;line-height:1.7}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--navy);z-index:60}
+h1,h2,h3,nav b,.stage b{font-family:"Barlow Condensed","Noto Sans KR",system-ui,sans-serif;letter-spacing:.2px}
+nav{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:50;background:var(--navy);display:flex;gap:2px;align-items:center;padding:8px 14px;overflow-x:auto;white-space:nowrap}
+nav b{color:#fff;font-size:1.25rem;margin-right:14px}
+nav a{color:#bcd0ea;text-decoration:none;font-size:.9rem;padding:6px 12px;border-radius:999px}
+nav a:hover,nav a:focus-visible{color:#fff;outline:2px solid var(--emlt)}
+nav a.on{background:var(--em);color:#fff}
+#deck{display:flex;height:100%;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-behavior:smooth;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
+#deck>*{flex:0 0 100%;min-width:100%;height:100%;overflow-y:auto;scroll-snap-align:start;scroll-snap-stop:always;padding:84px 24px 104px}
+.wrap{max-width:1040px;margin:0 auto}
+.two{display:grid;gap:32px;grid-template-columns:1.1fr .9fr;align-items:center;min-height:100%}
+@media (max-width:760px){.two{grid-template-columns:1fr;gap:18px}}
+h2{font-size:clamp(2rem,5vw,3rem);line-height:1.05;margin:0 0 10px;color:var(--navy)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) h2{color:#fff}}
+:root[data-theme="dark"] h2{color:#fff}
+h3{font-size:1.35rem;margin:0 0 4px}
+p{margin:0 0 12px}.mute{color:var(--mute)}
+.blk{border-left:4px solid var(--em);padding:2px 0 2px 14px;margin:0 0 16px}
+.blk.w{border-color:var(--warn)}
+.blk h3{margin:0}.blk p{margin:2px 0 0;color:var(--mute);font-size:.97rem}
+ul.l{margin:6px 0 0;padding-left:1.1rem;color:var(--mute)}
+.art{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px}
+.art svg{width:100%;height:auto;display:block}.art small{display:block;color:var(--mute);margin-top:8px}
+.note{background:var(--emsoft);border-radius:12px;padding:12px 16px;margin:14px 0 0;font-size:.97rem}
+#home{background:var(--navy);color:#fff;position:relative;display:flex;align-items:center}
+#home .wrap{position:relative;z-index:1}
+#home svg.track{position:absolute;inset:0;width:100%;height:100%}
+#home svg.track path{fill:none;stroke:var(--emlt);stroke-width:2;opacity:.35;stroke-dasharray:1800;stroke-dashoffset:1800;animation:draw 2.2s ease-out forwards}
+#home svg.track path:nth-child(2){animation-delay:.15s;opacity:.25}#home svg.track path:nth-child(3){animation-delay:.3s;opacity:.18}#home svg.track path:nth-child(4){animation-delay:.45s;opacity:.12}
+@keyframes draw{to{stroke-dashoffset:0}}
+#home h1{font-size:clamp(2.6rem,8vw,5.2rem);line-height:.98;margin:0 0 12px;max-width:760px}
+#home .en{color:var(--emlt);font-size:1.15rem;margin:0 0 22px}#home .lead{max-width:560px;font-size:1.15rem;color:#d6e3f5}
+.btn{display:inline-block;margin-top:18px;background:var(--emlt);color:#05281d;font-weight:700;padding:13px 26px;border-radius:999px;text-decoration:none}
+.btn:hover,.btn:focus-visible{background:#6ee7b7;outline:2px solid #fff}
+.lane{display:flex;height:64px;border-radius:12px;overflow:hidden;margin:6px 0 10px;font-size:.88rem;font-weight:700;color:#fff}
+.lane div{display:flex;align-items:center;justify-content:center;text-align:center;padding:0 6px}
+.lane .a{flex:1;background:var(--navy2)}.lane .b{flex:2;background:var(--em)}.lane .c{flex:1;background:var(--navy2)}
+.rice{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:10px 0}
+.rice div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 8px;text-align:center;font-size:.85rem;color:var(--mute)}
+.rice b{display:block;font-size:2rem;line-height:1;color:var(--em);font-family:"Barlow Condensed",system-ui,sans-serif}
+.rice span{display:block;color:var(--ink);font-weight:700}
+.tl{display:flex;justify-content:space-between;position:relative;margin:26px 0 8px;gap:6px}
+.tl::before{content:"";position:absolute;left:6%;right:6%;top:15px;height:4px;background:var(--line)}
+.stage{position:relative;flex:1;text-align:center;font-size:.82rem;color:var(--mute);line-height:1.35}
+.stage b{display:grid;place-items:center;width:34px;height:34px;margin:0 auto 6px;border-radius:50%;background:var(--em);color:#fff;font-size:1.1rem;position:relative}
+.stage:last-child b{background:var(--navy);outline:3px solid var(--emlt)}
+.stage span{display:block;color:var(--ink);font-weight:700}
+@media (max-width:640px){.tl{flex-direction:column;gap:12px}.tl::before{left:16px;right:auto;top:10px;bottom:10px;width:4px;height:auto}.stage{display:flex;gap:12px;text-align:left;align-items:center}.stage b{margin:0}}
+.verse{font-family:Georgia,serif;font-size:clamp(1.4rem,3.4vw,2.2rem);line-height:1.35;color:var(--ink);margin:0 0 6px}
+.verse+small{color:var(--em);font-weight:700}
+.two2{display:grid;gap:18px;grid-template-columns:1fr 1fr}@media (max-width:760px){.two2{grid-template-columns:1fr}}
+#ctl{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:55;display:flex;align-items:center;gap:6px;background:var(--navy);color:#fff;border-radius:999px;padding:4px;box-shadow:0 4px 18px rgba(0,0,0,.3)}
+#ctl button{width:44px;height:44px;border:0;border-radius:50%;background:transparent;color:#fff;font-size:1.4rem;cursor:pointer}
+#ctl button:hover,#ctl button:focus-visible{background:var(--navy2);outline:2px solid var(--emlt)}
+#ctl span{min-width:56px;text-align:center;font-weight:700;font-size:.92rem}
+footer{background:var(--navy);color:#cfe0f5;font-size:.9rem}footer h2{color:#fff;font-size:1.6rem}footer li{margin-bottom:9px;padding-left:2em;text-indent:-2em}footer ul{list-style:none;padding:0;margin:0}footer a{color:var(--emlt);word-break:break-all}footer small{display:block;color:#9fb6d3;margin-top:14px}
+@media (prefers-reduced-motion:reduce){#deck{scroll-behavior:auto}#home svg.track path{animation:none;stroke-dashoffset:0}}
+.tg{display:block;font-size:.85rem;font-weight:700;color:var(--em)}.tg.w{color:var(--warn)}
+.lane3{display:grid;grid-template-columns:1fr 1.4fr 1fr;border-radius:14px;overflow:hidden;margin:10px 0}.seg{padding:14px 16px;color:#fff;background:var(--navy2)}.seg:nth-child(2){background:var(--em)}.seg span{font-size:.85rem;opacity:.85}.seg h3{color:#fff}.seg p{margin:2px 0 0;font-size:.95rem;color:#eaf5ef}@media (max-width:760px){.lane3{grid-template-columns:1fr}}</style></head><body>
+<nav aria-label="Section navigation"><b>Injury Prevention &amp; Rehab</b>
+<a href="#home">Home</a><a href="#types">Injury Types</a><a href="#prevent">Prevention</a><a href="#rehab">Rehab</a><a href="#faith">Stewardship</a><a href="#future">Tech &amp; Support</a><a href="#refs">References</a></nav>
+<div id="deck">
+<header id="home"><svg class="track" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M-50 640C420 640 520 120 1250 120"/><path d="M-50 590C400 590 500 170 1250 170"/><path d="M-50 540C380 540 480 220 1250 220"/><path d="M-50 490C360 490 460 270 1250 270"/></svg>
+<div class="wrap"><h1>Sports Injury Prevention and Rehabilitation</h1><p class="en">Modern Approaches and Perspectives</p>
+<p class="lead">One serious injury can end a season, or a career. Prevention and safe recovery protect young athletes’ health and dreams.</p><a class="btn" href="#types">Start Learning</a></div></header>
+
+<section id="types"><div class="wrap two"><div><h2>Types and Causes of Injury</h2><p class="mute">Injuries happen in an instant or build up over time.</p>
+<div class="blk w"><span class="tg w">Acute</span><h3>Sudden injuries</h3><p>One event causes them: sprains, ACL tears, fractures (Johns Hopkins Medicine, 2026).</p></div>
+<div class="blk"><span class="tg">Overuse</span><h3>Built-up injuries</h3><p>Repeated strain causes them: tendinitis, stress fractures. About half of youth sports injuries (Johns Hopkins Medicine, 2026).</p></div>
+<div class="blk"><span class="tg">Causes</span><h3>Avoidable habits</h3><ul class="l"><li>Skipping the warm-up</li><li>Playing through pain</li><li>Too much training, too little rest</li><li>Returning too soon</li></ul></div></div>
+<div class="art"><svg viewBox="0 0 320 220" role="img" aria-label="Chart: an acute injury is a sudden spike, an overuse injury is a slow climb"><path d="M20 20V190H305" fill="none" stroke="currentColor" opacity=".35" stroke-width="2"/><path d="M20 180H150L162 40L174 180H300" fill="none" stroke="var(--warn)" stroke-width="4"/><path d="M20 182C110 178 200 150 300 50" fill="none" stroke="var(--em)" stroke-width="4"/><text x="176" y="34" fill="var(--warn)" font-size="14" font-weight="700">Acute</text><text x="200" y="118" fill="var(--em)" font-size="14" font-weight="700">Overuse</text><text x="250" y="208" fill="currentColor" opacity=".6" font-size="12">time</text></svg></div></div></section>
+
+<section id="prevent"><div class="wrap"><h2>Prevention and Functional Training</h2>
+<div class="two2"><div class="blk"><h3>Dynamic warm-up</h3><p>Active movements that raise intensity gradually (Sople &amp; Wilcox, 2025).</p></div><div class="blk"><h3>Functional training</h3><p>Functional training and injury prevention are linked through joint position sense and nerve–muscle activation (An &amp; Lee, 2021).</p></div></div>
+<div class="note"><b>Functional injury prevention:</b> neuromuscular control, agility, balance, and jumping, matched to the sport (An, 2023).</div>
+<h3 style="margin-top:18px">The FIFA 11+ Program</h3>
+<p class="mute">A warm-up for players aged 14 and older (FIFA, 2012). Done at least twice a week, it may cut injury risk by about 40% (E3 Rehab, 2020).</p>
+<div class="lane3"><div class="seg"><span>Part 1</span><h3>Running</h3><p>Wake the body up.</p></div><div class="seg"><span>Part 2</span><h3>Strength and balance</h3><p>Planks, hamstrings, single-leg balance, jumps.</p></div><div class="seg"><span>Part 3</span><h3>Finish running</h3><p>Bounding, plant and cut.</p></div></div></div></section>
+
+<section id="rehab"><div class="wrap"><h2>Rehabilitation and Safe Recovery</h2>
+<h3>First Aid: R.I.C.E.</h3>
+<div class="rice"><div><b>R</b><span>Rest</span>Stop using the area.</div><div><b>I</b><span>Ice</span>15–20 minutes, wrapped in a towel (Cleveland Clinic, 2025).</div><div><b>C</b><span>Compression</span>Snug, not tight.</div><div><b>E</b><span>Elevation</span>Above the heart.</div></div>
+<div class="note">Serious injury? <b>Go to a hospital.</b> PEACE &amp; LOVE has been proposed as a newer approach (Dubois &amp; Esculier, 2020).</div>
+<h3 style="margin-top:20px">After ACL Surgery: Five Stages</h3>
+<p class="mute">Stages follow Yeson Hospital’s video series (조영재). Always follow your care team.</p>
+<div class="tl"><div class="stage"><b>1</b><span>0–2 weeks</span></div><div class="stage"><b>2</b><span>2–6 weeks</span></div><div class="stage"><b>3</b><span>6–12 weeks</span></div><div class="stage"><b>4</b><span>3–6 months</span></div><div class="stage"><b>5</b><span>after 6 months</span></div></div>
+<div class="note">Return is decided by <b>function tests, not the calendar</b> (Kotsifaki et al., 2023).</div></div></section>
+
+<section id="faith"><div class="wrap two"><div><h2>Biblical Worldview and Stewardship</h2>
+<p class="verse">Your body is the temple of the Holy Ghost which is in you … therefore glorify God in your body.</p><small>1 Corinthians 6:19–20 (KJV)</small></div>
+<div><div class="blk"><h3>A trusted gift</h3><p>Caring for the body is part of stewardship.</p></div><div class="blk"><h3>People over trophies</h3><p>Choose to stop when pushing means harm.</p></div><div class="blk"><h3>Rest is wisdom</h3><p>Sleep, rest days, and recovery honor the gift.</p></div>
+<div class="note"><b>Reflect:</b> What is one thing I can do this week to care for my body?</div></div></div></section>
+
+<section id="future"><div class="wrap"><h2>Technology and the Support Team</h2>
+<div class="two2"><div class="blk"><h3>Wearable sensors</h3><p>Still exploratory; evidence linking sensor readings to injury is limited (Preatoni et al., 2022).</p></div><div class="blk"><h3>Online rehab videos</h3><p>Yeson Hospital shares ACL rehabilitation in a five-stage video series (조영재).</p></div>
+<div class="art"><h3>Coaches</h3><ul class="l"><li>Always warm up</li><li>Make it safe to say “it hurts”</li><li>Return athletes only with medical clearance</li></ul></div>
+<div class="art"><h3>Parents</h3><ul class="l"><li>Weekly hours at or below your child’s age (Johns Hopkins Medicine, 2026)</li><li>At least two rest days a week (Johns Hopkins Medicine, 2026)</li><li>Listen to pain before results</li></ul></div></div></div></section>
+
+<footer id="refs"><div class="wrap">
+<h2>References / Sources</h2>
+<p style="margin:0 0 12px;font-weight:700">Works Cited</p>
+<ul class="refs">
+<li>An, Keun-Ok. “The Role of the Asian Journal of Kinesiology and Kinesiologists in Applying and Promoting Functional Injury Prevention.” <i>The Asian Journal of Kinesiology</i>, vol. 25, no. 3, 2023, pp. 1–2, <a href="https://doi.org/10.15758/ajk.2023.25.3.1" target="_blank" rel="noopener">doi.org/10.15758/ajk.2023.25.3.1</a>.</li>
+<li>An, Keun-Ok, and Kwang-Jin Lee. “Sports Injury Prevention and Functional Training: A Literature Review.” <i>The Asian Journal of Kinesiology</i>, vol. 23, no. 1, 2021, pp. 46–52, <a href="https://doi.org/10.15758/ajk.2021.23.1.46" target="_blank" rel="noopener">doi.org/10.15758/ajk.2021.23.1.46</a>.</li>
+<li>Cleveland Clinic. “RICE Method for Injury.” <i>Cleveland Clinic</i>, 24 Jan. 2025, <a href="https://my.clevelandclinic.org/health/treatments/rice-method" target="_blank" rel="noopener">my.clevelandclinic.org/health/treatments/rice-method</a>.</li>
+<li>Dubois, Blaise, and Jean-François Esculier. “Soft-Tissue Injuries Simply Need PEACE and LOVE.” <i>British Journal of Sports Medicine</i>, vol. 54, no. 2, 2020, pp. 72–73, <a href="https://doi.org/10.1136/bjsports-2019-101253" target="_blank" rel="noopener">doi.org/10.1136/bjsports-2019-101253</a>.</li>
+<li>E3 Rehab. “FIFA 11+ Injury Prevention Program (Plus FREE Handouts).” <i>YouTube</i>, 19 Nov. 2020, <a href="https://www.youtube.com/watch?v=X5YyunLZzBc" target="_blank" rel="noopener">www.youtube.com/watch?v=X5YyunLZzBc</a>.</li>
+<li>FIFA. “The ‘11+’ Warm-up.” Video series, Parts 1–15, <i>YouTube</i>, uploaded by FIFA, Mar.–May 2012, <a href="https://www.youtube.com/playlist?list=PLCGIzmTE4d0jJ8nngB9Szd8uWwuEPD4QD" target="_blank" rel="noopener">www.youtube.com/playlist?list=PLCGIzmTE4d0jJ8nngB9Szd8uWwuEPD4QD</a>.</li>
+<li>Johns Hopkins Medicine. “Youth Sport Specialization: Pros, Cons and Age Guidelines.” <i>Johns Hopkins Medicine</i>, 26 Aug. 2026, <a href="https://www.hopkinsmedicine.org/health/conditions-and-diseases/sports-injuries/youth-sport-specialization" target="_blank" rel="noopener">www.hopkinsmedicine.org/health/conditions-and-diseases/sports-injuries/youth-sport-specialization</a>.</li>
+<li>Kotsifaki, Roula, et al. “Aspetar Clinical Practice Guideline on Rehabilitation after Anterior Cruciate Ligament Reconstruction.” <i>British Journal of Sports Medicine</i>, vol. 57, no. 9, 2023, pp. 500–514, <a href="https://doi.org/10.1136/bjsports-2022-106158" target="_blank" rel="noopener">doi.org/10.1136/bjsports-2022-106158</a>.</li>
+<li>Preatoni, Ezio, et al. “The Use of Wearable Sensors for Preventing, Assessing, and Informing Recovery from Sport-Related Musculoskeletal Injuries: A Systematic Scoping Review.” <i>Sensors</i>, vol. 22, no. 9, 2022, article 3225, <a href="https://doi.org/10.3390/s22093225" target="_blank" rel="noopener">doi.org/10.3390/s22093225</a>.</li>
+<li>Shamus, Eric, and Jennifer Shamus. <i>Sports Injury: Prevention &amp; Rehabilitation</i>. McGraw-Hill, 2001.</li>
+<li>Sople, Derek, and Reg B. Wilcox III. “Dynamic Warm-ups Play Pivotal Role in Athletic Performance and Injury Prevention.” <i>Arthroscopy, Sports Medicine, and Rehabilitation</i>, vol. 7, no. 2, 2025, article 101023, <a href="https://doi.org/10.1016/j.asmr.2024.101023" target="_blank" rel="noopener">doi.org/10.1016/j.asmr.2024.101023</a>.</li>
+<li>van Melick, Nicky, et al. “Evidence-Based Clinical Practice Update: Practice Guidelines for Anterior Cruciate Ligament Rehabilitation Based on a Systematic Review and Multidisciplinary Consensus.” <i>British Journal of Sports Medicine</i>, vol. 50, no. 24, 2016, pp. 1506–1515, <a href="https://doi.org/10.1136/bjsports-2015-095898" target="_blank" rel="noopener">doi.org/10.1136/bjsports-2015-095898</a>.</li>
+<li>Walker, Brad. <i>The Anatomy of Sports Injuries: Your Illustrated Guide to Prevention, Diagnosis, and Treatment</i>. 2nd ed., Human Kinetics, 2025.</li>
+<li>조영재. “전방십자인대 수술 후 재활 1단계(0-2주)” [ACL Surgery Rehabilitation Stage 1 (0–2 Weeks)]. <i>YouTube</i>, uploaded by 예손병원_근골격계 진료의 기준, <a href="https://www.youtube.com/watch?v=aaEl4g6Kv7M" target="_blank" rel="noopener">www.youtube.com/watch?v=aaEl4g6Kv7M</a>.</li>
+<li>조영재. “전방십자인대 수술 후 재활 2단계(2-6주)” [ACL Surgery Rehabilitation Stage 2 (2–6 Weeks)]. <i>YouTube</i>, uploaded by 예손병원_근골격계 진료의 기준, <a href="https://www.youtube.com/watch?v=dWeCN-kZ6VU" target="_blank" rel="noopener">www.youtube.com/watch?v=dWeCN-kZ6VU</a>.</li>
+<li>조영재. “전방십자인대 수술 후 재활 3단계(6-12주)” [ACL Surgery Rehabilitation Stage 3 (6–12 Weeks)]. <i>YouTube</i>, uploaded by 예손병원_근골격계 진료의 기준, <a href="https://www.youtube.com/watch?v=7FOKXtX1oXI" target="_blank" rel="noopener">www.youtube.com/watch?v=7FOKXtX1oXI</a>.</li>
+<li>조영재. “전방십자인대 수술 후 재활 4단계(3-6개월)” [ACL Surgery Rehabilitation Stage 4 (3–6 Months)]. <i>YouTube</i>, uploaded by 예손병원_근골격계 진료의 기준, <a href="https://www.youtube.com/watch?v=w4iksh8LP_I" target="_blank" rel="noopener">www.youtube.com/watch?v=w4iksh8LP_I</a>.</li>
+<li>조영재. “전방십자인대 수술 후 재활 5단계(6개월 이후)” [ACL Surgery Rehabilitation Stage 5 (After 6 Months)]. <i>YouTube</i>, uploaded by 예손병원_근골격계 진료의 기준, 14 Aug. 2024, <a href="https://www.youtube.com/watch?v=cXJa4sd6WaU" target="_blank" rel="noopener">www.youtube.com/watch?v=cXJa4sd6WaU</a>.</li>
+</ul>
+<small>The (author, year) marks in the text refer to content checked in the sources above. Sentences without marks are general explanations. The books by Shamus and Walker are included as further reading and are not the basis for any specific sentence in the text.</small>
+<small>This site is general educational information and does not replace a doctor’s diagnosis and treatment. If you have pain or an injury, consult a medical professional.</small>
+</div></footer>
+</div>
+<div id="ctl"><button id="pv" aria-label="Previous section">&#8249;</button><span id="cnt">1 / 7</span><button id="nx" aria-label="Next section">&#8250;</button></div>
+<script>
+(function(){
+var deck=document.getElementById('deck'),nav=document.querySelector('nav'),cnt=document.getElementById('cnt'),t;
+var panels=[].slice.call(deck.children),links=[].slice.call(nav.querySelectorAll('a'));
+function idx(){return Math.round(deck.scrollLeft/deck.clientWidth)}
+function go(i){i=Math.max(0,Math.min(panels.length-1,i));deck.scrollTo({left:i*deck.clientWidth})}
+function upd(){var i=idx();cnt.textContent=(i+1)+' / '+panels.length;
+links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+panels[i].id)});
+var n=links[i];if(n){nav.scrollLeft=n.offsetLeft-(nav.clientWidth-n.offsetWidth)/2}}
+deck.addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(upd,60)});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;
+var h=a.getAttribute('href'),k=panels.findIndex(function(p){return '#'+p.id===h});if(k>=0){e.preventDefault();go(k)}});
+document.getElementById('pv').onclick=function(){go(idx()-1)};
+document.getElementById('nx').onclick=function(){go(idx()+1)};
+document.addEventListener('keydown',function(e){if(e.key==='ArrowRight')go(idx()+1);if(e.key==='ArrowLeft')go(idx()-1)});
+window.addEventListener('resize',function(){deck.scrollLeft=idx()*deck.clientWidth});
+var h0=panels.findIndex(function(p){return '#'+p.id===location.hash});if(h0>0){deck.style.scrollBehavior='auto';deck.scrollLeft=h0*deck.clientWidth;deck.style.scrollBehavior=''}
+upd();
+})();
+</script>
+</body>
+</html>
